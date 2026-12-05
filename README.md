@@ -58,7 +58,7 @@ These are tied to my personal setup (transcript paths, memory layout) — feel f
 | Skill | What it does | Source |
 |---|---|---|
 | [`suzu`](skills/suzu/SKILL.md) | Retrospective on a past session — diagnose the agent's environment (steering files, hooks, skills, tooling) for the standing conditions that made it go wrong, and propose the edits that fix them. Ships `filter_transcript.py` to condense a transcript into a timeline + context report. | own |
-| [`auditing-claude-md`](skills/auditing-claude-md/SKILL.md) | Audit an existing CLAUDE.md and sort every block into keep / shrink / move-to-skill / cut. | own |
+| [`auditing-claude-md`](skills/auditing-claude-md/SKILL.md) | Audit an existing CLAUDE.md and sort every block into keep / shrink / move-to-skill / move-to-rule / cut. | own |
 
 ## Notes
 
